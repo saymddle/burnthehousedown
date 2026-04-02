@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-6xl;
+  }
+
+  .section-lg {
+    @apply py-20;
+  }
+
+  .section-md {
+    @apply py-16;
+  }
+
+  .section-sm {
+    @apply py-12;
+  }
+
+  .btn-primary {
+    @apply w-full rounded-xl bg-orange-500 px-6 py-3 text-center text-black transition hover:bg-orange-400 md:w-auto;
+    @apply font-semibold;
+  }
+
+  .btn-secondary {
+    @apply w-full rounded-xl border border-orange-500 px-6 py-3 text-center text-orange-500 transition hover:bg-orange-500 hover:text-black md:w-auto;
+  }
+
+  .panel-card {
+    @apply rounded-xl border border-neutral-800 bg-neutral-900 p-6 transition hover:scale-[1.02];
+  }
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(255, 107, 26, 0.18), transparent 34%),
+    linear-gradient(180deg, #0a0a0a 0%, #050505 55%, #030303 100%);
+  color: #f5ede3;
+}
+
+* {
+  border-color: rgba(245, 237, 227, 0.12);
+}
+
+::selection {
+  background: rgba(255, 107, 26, 0.32);
+  color: #fff7ef;
+}
